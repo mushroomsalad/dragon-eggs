@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "salad_eggs",
+  "version": "1.0.0-beta.3+26.3",
+  "name": "mushroom__salad's Dragon Eggs",
+  "authors": [
+    "mushroom__salad"
+  ],
+  "description": "Six collectible dragon eggs with generation lore and a reward for every Ender Dragon rematch. Includes a hidden challenge for collecting every egg type.",
+  "environment": "*",
+  "mixins": [
+    "salad_eggs.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.168.0"
+  },
+  "breaks": {
+    "mold_eggs": "*"
+  },
+  "license": "MIT"
+}

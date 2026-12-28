@@ -1,0 +1,19 @@
+# Local Minecraft runtime and build outputs
+*.jar
+*.log
+*.class
+out/
+lib/
+clientlib/
+clienttests/
+clienttmp/
+META-INF/
+jdk-*/
+info.json
+loaders.json
+run/
+saves/
+.gradle/
+.idea/
+.vscode/
+.env

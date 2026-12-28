@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/dragon_egg",
+  "textures": {
+    "all": "salad_eggs:block/crimson",
+    "particle": "salad_eggs:block/crimson"
+  }
+}
