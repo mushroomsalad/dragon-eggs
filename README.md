@@ -1,6 +1,6 @@
 # Mushroomsalad's Dragon Eggs
 
-Fight the Ender Dragon again to collect six dragon egg variants of varying rarity, each with generation lore, unique properties and new advancements.
+Collect six dragon egg variants of varying rarity from Ender Dragon fights. Each egg records its generation; rare eggs unlock advancements, and some have special properties.
 
 ## Installation
 
@@ -9,7 +9,7 @@ Fight the Ender Dragon again to collect six dragon egg variants of varying rarit
 - Fabric API
 - Java 25
 
-Install on both client and server for multiplayer. Currently in beta.
+Install on both client and server for multiplayer (not yet verified). Currently in beta; back up your world before testing.
 
 ## Development
 
