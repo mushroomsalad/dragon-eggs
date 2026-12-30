@@ -11,9 +11,8 @@ import com.google.gson.JsonParser;
 import com.mojang.serialization.JsonOps;
 public class ClientChecks {
  public static void check()throws Exception{
-  net.minecraft.client.renderer.item.ItemModels.bootstrap();
-  net.minecraft.client.renderer.item.properties.select.SelectItemModelProperties.bootstrap();
-  try(var z=new ZipFile("../salad-dragon-eggs-1.0.0-beta.1+26.3.jar");var game=new ZipFile("../client.jar")){
+  net.minecraft.client.ClientBootstrap.bootstrap();
+  try(var z=new ZipFile("../../salad-dragon-eggs-1.0.0-beta.3+26.4.1.jar");var game=new ZipFile("../../client.jar")){
    for(var shade:Eggs.Shade.values()){
     var block=Trophy.blocks.get(shade);
     var path=shade.key().split(":")[1];

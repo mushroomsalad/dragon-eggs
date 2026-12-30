@@ -94,7 +94,7 @@ public final class Trophy extends BaseEntityBlock {
   for(var shade:Eggs.Shade.values()){
    var id=Identifier.parse(shade.key()+"_egg");
    var key=ResourceKey.create(Registries.BLOCK,id);
-   var block=new Trophy(BlockBehaviour.Properties.of().setId(key).sound(Blocks.SNIFFER_EGG.defaultBlockState().getSoundType()).strength(.7f,1200f).noOcclusion()
+   var block=new Trophy(BlockBehaviour.Properties.of().setId(key).sound(Blocks.SNIFFER_EGG.defaultBlockState().getSounds().orElseThrow()).strength(.7f,1200f).noOcclusion()
      .noLootTable().pushReaction(PushReaction.IMMOVEABLE),shade);
    Registry.register(BuiltInRegistries.BLOCK,key,block);blocks.put(shade,block);
   }
