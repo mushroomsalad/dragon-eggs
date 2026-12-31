@@ -2,17 +2,17 @@ plugins {
   id 'fabric-loom' version '1.8.13'
   id 'java'
 }
-version = '1.0.0-beta.4+1.21.1'
+version = '1.0.0-beta.5+1.20.1-fabric'
 group = 'salad.eggs'
 base { archivesName = 'salad-dragon-eggs' }
 repositories { maven { url = 'https://maven.fabricmc.net/' }; mavenCentral() }
 dependencies {
-  minecraft 'com.mojang:minecraft:1.21.1'
+  minecraft 'com.mojang:minecraft:1.20.1'
   mappings loom.officialMojangMappings()
   modImplementation 'net.fabricmc:fabric-loader:0.16.14'
-  modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.19+1.21.1'
+  modImplementation 'net.fabricmc.fabric-api:fabric-api:0.92.13+1.20.1'
 }
 sourceSets { main { java.srcDirs = ['src']; resources.srcDirs = ['res'] } }
-java { toolchain { languageVersion = JavaLanguageVersion.of(21) }; withSourcesJar() }
-tasks.withType(JavaCompile).configureEach { options.release = 21; options.encoding = 'UTF-8' }
+java { toolchain { languageVersion = JavaLanguageVersion.of(17) }; withSourcesJar() }
+tasks.withType(JavaCompile).configureEach { options.release = 17; options.encoding = 'UTF-8' }
 loom { mixin { useLegacyMixinAp = false } }

@@ -2,13 +2,13 @@
   "parent": "minecraft:end/dragon_egg",
   "display": {
     "title": {
-      "text": "A Gem of an Egg"
+      "text": "Pearl of the End"
     },
     "description": {
-      "text": "Obtain an Amethyst Dragon Egg."
+      "text": "Obtain a Pearl Dragon Egg."
     },
     "icon": {
-      "id": "salad_eggs:amethyst_egg"
+      "item": "salad_eggs:pearl_egg"
     },
     "frame": "goal",
     "show_toast": true,
@@ -21,7 +21,9 @@
       "conditions": {
         "items": [
           {
-            "items": "salad_eggs:amethyst_egg"
+            "items": [
+              "salad_eggs:pearl_egg"
+            ]
           }
         ]
       }

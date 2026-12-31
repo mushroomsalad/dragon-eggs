@@ -8,7 +8,7 @@
       "text": "Obtain every kind of egg in the world."
     },
     "icon": {
-      "id": "salad_eggs:netherite_egg"
+      "item": "salad_eggs:netherite_egg"
     },
     "frame": "challenge",
     "show_toast": true,
@@ -21,7 +21,9 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:egg"
+            "items": [
+              "minecraft:egg"
+            ]
           }
         ]
       }
@@ -31,7 +33,9 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:turtle_egg"
+            "items": [
+              "minecraft:turtle_egg"
+            ]
           }
         ]
       }
@@ -41,67 +45,81 @@
       "conditions": {
         "items": [
           {
-            "items": "minecraft:sniffer_egg"
+            "items": [
+              "minecraft:sniffer_egg"
+            ]
           }
         ]
       }
     },
-    "black": {
+    "black_egg_trophy": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "items": "minecraft:dragon_egg"
+            "items": [
+              "salad_eggs:black_egg"
+            ]
           }
         ]
       }
     },
-    "amethyst": {
+    "amethyst_egg_trophy": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "items": "salad_eggs:amethyst_egg"
+            "items": [
+              "salad_eggs:amethyst_egg"
+            ]
           }
         ]
       }
     },
-    "pearl": {
+    "pearl_egg_trophy": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "items": "salad_eggs:pearl_egg"
+            "items": [
+              "salad_eggs:pearl_egg"
+            ]
           }
         ]
       }
     },
-    "crimson": {
+    "crimson_egg_trophy": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "items": "salad_eggs:crimson_egg"
+            "items": [
+              "salad_eggs:crimson_egg"
+            ]
           }
         ]
       }
     },
-    "golden": {
+    "golden_egg_trophy": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "items": "salad_eggs:golden_egg"
+            "items": [
+              "salad_eggs:golden_egg"
+            ]
           }
         ]
       }
     },
-    "netherite": {
+    "netherite_egg_trophy": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "items": "salad_eggs:netherite_egg"
+            "items": [
+              "salad_eggs:netherite_egg"
+            ]
           }
         ]
       }
@@ -118,22 +136,22 @@
       "sniffer_egg"
     ],
     [
-      "black"
+      "black_egg_trophy"
     ],
     [
-      "amethyst"
+      "amethyst_egg_trophy"
     ],
     [
-      "pearl"
+      "pearl_egg_trophy"
     ],
     [
-      "crimson"
+      "crimson_egg_trophy"
     ],
     [
-      "golden"
+      "golden_egg_trophy"
     ],
     [
-      "netherite"
+      "netherite_egg_trophy"
     ]
   ]
 }

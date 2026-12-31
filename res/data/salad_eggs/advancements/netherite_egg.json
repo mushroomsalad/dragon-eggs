@@ -2,13 +2,13 @@
   "parent": "minecraft:end/dragon_egg",
   "display": {
     "title": {
-      "text": "Too Hot to Hatch"
+      "text": "Hard-Boiled"
     },
     "description": {
-      "text": "Obtain a Ruby Dragon Egg."
+      "text": "Obtain a Netherite Dragon Egg."
     },
     "icon": {
-      "id": "salad_eggs:crimson_egg"
+      "item": "salad_eggs:netherite_egg"
     },
     "frame": "goal",
     "show_toast": true,
@@ -21,7 +21,9 @@
       "conditions": {
         "items": [
           {
-            "items": "salad_eggs:crimson_egg"
+            "items": [
+              "salad_eggs:netherite_egg"
+            ]
           }
         ]
       }

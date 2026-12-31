@@ -2,13 +2,13 @@
   "parent": "minecraft:end/dragon_egg",
   "display": {
     "title": {
-      "text": "Hard-Boiled"
+      "text": "A Gem of an Egg"
     },
     "description": {
-      "text": "Obtain a Netherite Dragon Egg."
+      "text": "Obtain an Amethyst Dragon Egg."
     },
     "icon": {
-      "id": "salad_eggs:netherite_egg"
+      "item": "salad_eggs:amethyst_egg"
     },
     "frame": "goal",
     "show_toast": true,
@@ -21,7 +21,9 @@
       "conditions": {
         "items": [
           {
-            "items": "salad_eggs:netherite_egg"
+            "items": [
+              "salad_eggs:amethyst_egg"
+            ]
           }
         ]
       }

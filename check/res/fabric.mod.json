@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"dragon_port_check","version":"1.0.0","name":"Dragon Eggs Private Port Check","environment":"server","entrypoints":{"preLaunch":["test.Start"]},"depends":{"salad_eggs":"*","fabric-api":"*"}}
