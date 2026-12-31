@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"zz_salad_port_probe","version":"1.0.0","name":"Private port verification only","environment":"server","entrypoints":{"main":["portprobe.Checks"]},"depends":{"salad_eggs":"*","fabricloader":"*","minecraft":"1.21.1"}}

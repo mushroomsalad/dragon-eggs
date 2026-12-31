@@ -99,7 +99,7 @@ public final class Trophy extends BaseEntityBlock {
   }
  }
  private Trophy(BlockBehaviour.Properties settings,Eggs.Shade shade){super(settings);this.shade=shade;}
- // Loader-independent factories; the NeoForge entrypoint owns registry registration.
+ // Loader-independent factories; the Fabric entrypoint owns registry registration.
  public static Trophy createBlock(Eggs.Shade shade){
   return new Trophy(BlockBehaviour.Properties.of().sound(Blocks.SNIFFER_EGG.defaultBlockState().getSoundType()).strength(.7f,1200f).noOcclusion()
     .noLootTable().pushReaction(PushReaction.BLOCK),shade);
