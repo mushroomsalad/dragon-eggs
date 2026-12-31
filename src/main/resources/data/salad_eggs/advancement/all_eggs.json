@@ -1,0 +1,139 @@
+{
+  "parent": "minecraft:end/dragon_egg",
+  "display": {
+    "title": {
+      "text": "Eggsistential Crisis"
+    },
+    "description": {
+      "text": "Obtain every kind of egg in the world."
+    },
+    "icon": {
+      "id": "salad_eggs:netherite_egg"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "egg": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:egg"
+          }
+        ]
+      }
+    },
+    "turtle_egg": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:turtle_egg"
+          }
+        ]
+      }
+    },
+    "sniffer_egg": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:sniffer_egg"
+          }
+        ]
+      }
+    },
+    "black": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:dragon_egg"
+          }
+        ]
+      }
+    },
+    "amethyst": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "salad_eggs:amethyst_egg"
+          }
+        ]
+      }
+    },
+    "pearl": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "salad_eggs:pearl_egg"
+          }
+        ]
+      }
+    },
+    "crimson": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "salad_eggs:crimson_egg"
+          }
+        ]
+      }
+    },
+    "golden": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "salad_eggs:golden_egg"
+          }
+        ]
+      }
+    },
+    "netherite": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "salad_eggs:netherite_egg"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "egg"
+    ],
+    [
+      "turtle_egg"
+    ],
+    [
+      "sniffer_egg"
+    ],
+    [
+      "black"
+    ],
+    [
+      "amethyst"
+    ],
+    [
+      "pearl"
+    ],
+    [
+      "crimson"
+    ],
+    [
+      "golden"
+    ],
+    [
+      "netherite"
+    ]
+  ]
+}

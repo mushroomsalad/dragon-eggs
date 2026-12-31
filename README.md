@@ -1,26 +1,9 @@
-# Mushroomsalad's Dragon Eggs
+# Mushroom Salad's Dragon Eggs — NeoForge 1.21.1
 
-Collect six dragon egg variants of varying rarity from Ender Dragon fights. Each egg records its generation; rare eggs unlock advancements, and some have special properties.
+Collect a dragon egg after every Ender Dragon defeat. The first is the original Dragon Egg; subsequent defeats can also yield Amethyst, Pearl, Ruby, Golden or Netherite eggs. Generation lore is preserved, and there are unique behaviors and advancements.
 
-## Installation
+**Requirements:** Minecraft 1.21.1, NeoForge 21.1.265 (Java 21). Install on both client and server. Single-player tested; multiplayer and cross-version/cross-loader save migration are not verified.
 
-- Minecraft 26.3 (this branch)
-- Fabric Loader 0.20.1+
-- Fabric API
-- Java 25
-
-Install on both client and server for multiplayer (not yet verified). Currently in beta; back up your world before testing.
-
-## Other Minecraft versions
-
-- [Fabric 26.4.1 source](https://github.com/mushroomsalad/dragon-eggs/tree/fabric-26.4.1) — use the corresponding 26.4.1 build from CurseForge when available.
-
-## Development
-
-See [BUILD.md](BUILD.md) for build instructions. Report bugs through GitHub Issues.
-
-## License
-
-Original code is MIT-licensed. See [LICENSE](LICENSE) and [NOTICE](NOTICE) for details.
+Build from source with a Java 21 JDK and Gradle compatible with NeoForge ModDevGradle 2.0.150: `gradle build`. This version's release was compiled against official patched NeoForge classes. See LICENSE and NOTICE.
 
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mushroom-salads-dragon-eggs)

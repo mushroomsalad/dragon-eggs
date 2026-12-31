@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:end/dragon_egg",
+  "display": {
+    "title": {
+      "text": "Hard-Boiled"
+    },
+    "description": {
+      "text": "Obtain a Netherite Dragon Egg."
+    },
+    "icon": {
+      "id": "salad_eggs:netherite_egg"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "obtained": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "salad_eggs:netherite_egg"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtained"
+    ]
+  ]
+}

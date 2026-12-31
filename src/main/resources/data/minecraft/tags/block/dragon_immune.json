@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "salad_eggs:black_egg",
+    "salad_eggs:amethyst_egg",
+    "salad_eggs:pearl_egg",
+    "salad_eggs:crimson_egg",
+    "salad_eggs:golden_egg",
+    "salad_eggs:netherite_egg"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "salad.eggs.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "Fight",
+    "Place",
+    "Mining",
+    "FallDrop"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
