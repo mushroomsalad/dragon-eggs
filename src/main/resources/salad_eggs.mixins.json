@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "salad.eggs.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "salad_eggs.refmap.json",
+  "mixins": ["EndFightMixin", "FallingEggMixin", "MiningMixin"],
+  "injectors": {"defaultRequire": 1}
+}

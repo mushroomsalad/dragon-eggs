@@ -12,7 +12,7 @@ import salad.eggs.Eggs;
 
 @Mixin(FallingBlockEntity.class)
 public abstract class FallingEggMixin {
-    @Redirect(method="tick",at=@At(value="INVOKE",target="Lnet/minecraft/world/entity/item/FallingBlockEntity;spawnAtLocation(Lnet/minecraft/world/level/ItemLike;)Lnet/minecraft/world/entity/item/ItemEntity;"),require=3, expect=3)
+    @Redirect(method="tick",at=@At(value="INVOKE",target="Lnet/minecraft/world/entity/item/FallingBlockEntity;spawnAtLocation(Lnet/minecraft/world/level/ItemLike;)Lnet/minecraft/world/entity/item/ItemEntity;"),require=3)
     private ItemEntity saladDrop(FallingBlockEntity falling,ItemLike item) {
         if(!(falling.getBlockState().getBlock() instanceof Trophy trophy)) return falling.spawnAtLocation(item);
         String generation=falling.blockData==null?"?":falling.blockData.getString(TrophyStorage.KEY);

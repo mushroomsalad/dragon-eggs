@@ -1,0 +1,36 @@
+{
+  "mappings": {
+    "salad/eggs/mixin/EndFightMixin": {
+      "Lnet/minecraft/server/level/ServerLevel;setBlockAndUpdate(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)Z": "Lnet/minecraft/server/level/ServerLevel;m_46597_(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)Z",
+      "Lnet/minecraft/world/level/dimension/end/EndDragonFight;spawnNewGateway()V": "Lnet/minecraft/world/level/dimension/end/EndDragonFight;m_64109_()V",
+      "setDragonKilled": "Lnet/minecraft/world/level/dimension/end/EndDragonFight;m_64085_(Lnet/minecraft/world/entity/boss/enderdragon/EnderDragon;)V"
+    },
+    "salad/eggs/mixin/FallingEggMixin": {
+      "Lnet/minecraft/world/entity/item/FallingBlockEntity;spawnAtLocation(Lnet/minecraft/world/level/ItemLike;)Lnet/minecraft/world/entity/item/ItemEntity;": "Lnet/minecraft/world/entity/item/FallingBlockEntity;m_19998_(Lnet/minecraft/world/level/ItemLike;)Lnet/minecraft/world/entity/item/ItemEntity;",
+      "tick": "Lnet/minecraft/world/entity/item/FallingBlockEntity;m_8119_()V"
+    },
+    "salad/eggs/mixin/MiningMixin": {
+      "Lnet/minecraft/server/level/ServerPlayerGameMode;isCreative()Z": "Lnet/minecraft/server/level/ServerPlayerGameMode;m_9295_()Z",
+      "handleBlockBreakAction": "Lnet/minecraft/server/level/ServerPlayerGameMode;m_214168_(Lnet/minecraft/core/BlockPos;Lnet/minecraft/network/protocol/game/ServerboundPlayerActionPacket$Action;Lnet/minecraft/core/Direction;II)V",
+      "tick": "Lnet/minecraft/server/level/ServerPlayerGameMode;m_7712_()V"
+    }
+  },
+  "data": {
+    "searge": {
+      "salad/eggs/mixin/EndFightMixin": {
+        "Lnet/minecraft/server/level/ServerLevel;setBlockAndUpdate(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)Z": "Lnet/minecraft/server/level/ServerLevel;m_46597_(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)Z",
+        "Lnet/minecraft/world/level/dimension/end/EndDragonFight;spawnNewGateway()V": "Lnet/minecraft/world/level/dimension/end/EndDragonFight;m_64109_()V",
+        "setDragonKilled": "Lnet/minecraft/world/level/dimension/end/EndDragonFight;m_64085_(Lnet/minecraft/world/entity/boss/enderdragon/EnderDragon;)V"
+      },
+      "salad/eggs/mixin/FallingEggMixin": {
+        "Lnet/minecraft/world/entity/item/FallingBlockEntity;spawnAtLocation(Lnet/minecraft/world/level/ItemLike;)Lnet/minecraft/world/entity/item/ItemEntity;": "Lnet/minecraft/world/entity/item/FallingBlockEntity;m_19998_(Lnet/minecraft/world/level/ItemLike;)Lnet/minecraft/world/entity/item/ItemEntity;",
+        "tick": "Lnet/minecraft/world/entity/item/FallingBlockEntity;m_8119_()V"
+      },
+      "salad/eggs/mixin/MiningMixin": {
+        "Lnet/minecraft/server/level/ServerPlayerGameMode;isCreative()Z": "Lnet/minecraft/server/level/ServerPlayerGameMode;m_9295_()Z",
+        "handleBlockBreakAction": "Lnet/minecraft/server/level/ServerPlayerGameMode;m_214168_(Lnet/minecraft/core/BlockPos;Lnet/minecraft/network/protocol/game/ServerboundPlayerActionPacket$Action;Lnet/minecraft/core/Direction;II)V",
+        "tick": "Lnet/minecraft/server/level/ServerPlayerGameMode;m_7712_()V"
+      }
+    }
+  }
+}

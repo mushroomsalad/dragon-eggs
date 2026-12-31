@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="salad_eggs"
+version="1.0.0-beta.4+1.20.1"
+displayName="Mushroom Salad's Dragon Eggs"
+authors="mushroom__salad"
+description='''Six collectible dragon eggs with generation lore and a reward for every Ender Dragon rematch. Includes a hidden challenge for collecting every egg type obtainable in Minecraft 1.20.1.'''
+[[dependencies.salad_eggs]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.22,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.salad_eggs]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"

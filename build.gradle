@@ -1,18 +1,35 @@
+// Conventional ForgeGradle 6/MixinGradle scaffold. See README for the verified direct build.
+buildscript {
+    repositories { maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }; mavenCentral() }
+    dependencies { classpath 'org.spongepowered:mixingradle:0.7-SNAPSHOT' }
+}
 plugins {
-  id 'fabric-loom' version '1.8.13'
-  id 'java'
+    id 'java'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
 }
-version = '1.0.0-beta.5+1.20.1-fabric'
+apply plugin: 'org.spongepowered.mixin'
 group = 'salad.eggs'
-base { archivesName = 'salad-dragon-eggs' }
-repositories { maven { url = 'https://maven.fabricmc.net/' }; mavenCentral() }
-dependencies {
-  minecraft 'com.mojang:minecraft:1.20.1'
-  mappings loom.officialMojangMappings()
-  modImplementation 'net.fabricmc:fabric-loader:0.16.14'
-  modImplementation 'net.fabricmc.fabric-api:fabric-api:0.92.13+1.20.1'
+version = '1.0.0-beta.4+1.20.1'
+base.archivesName = 'salad-dragon-eggs-forge'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'info'
+            mods { salad_eggs { source sourceSets.main } }
+        }
+        client {}
+        server { args '--nogui' }
+    }
 }
-sourceSets { main { java.srcDirs = ['src']; resources.srcDirs = ['res'] } }
-java { toolchain { languageVersion = JavaLanguageVersion.of(17) }; withSourcesJar() }
-tasks.withType(JavaCompile).configureEach { options.release = 17; options.encoding = 'UTF-8' }
-loom { mixin { useLegacyMixinAp = false } }
+repositories { maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }; mavenCentral() }
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.22'
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+}
+mixin { add sourceSets.main, 'salad_eggs.refmap.json'; config 'salad_eggs.mixins.json' }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = 17 }
+jar { manifest.attributes('MixinConfigs': 'salad_eggs.mixins.json', 'FMLModType': 'MOD') }
+jar.finalizedBy('reobfJar')

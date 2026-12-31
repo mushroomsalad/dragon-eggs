@@ -1,8 +1,8 @@
 pluginManagement {
-  repositories {
-    maven { url = 'https://maven.fabricmc.net/' }
-    gradlePluginPortal()
-    mavenCentral()
-  }
+    repositories {
+        gradlePluginPortal()
+        maven { url = 'https://maven.minecraftforge.net/' }
+        maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }
+    }
 }
-rootProject.name = 'salad-dragon-eggs'
+rootProject.name = 'salad-dragon-eggs-forge-1.20.1'
